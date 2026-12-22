@@ -15,6 +15,9 @@ updates:
       - eigger/hass-repo-standards/*
 - package-ecosystem: pip
   directory: /
+  # Follow the version pinned by Home Assistant, updated with the HA test plugin.
+  ignore:
+  - dependency-name: habluetooth
   schedule:
     interval: weekly
   exclude-paths:
